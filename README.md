@@ -57,6 +57,35 @@
 - **知识库**：Get 笔记 API
 - **移动端**：React Native + Expo
 
+## 📁 目录结构
+
+```text
+Gaokao-Review/
+├── index.html              # Web 端 Vite 页面入口
+├── index.tsx               # React 应用挂载入口
+├── components/             # 核心页面组件（AuthPage、TutorChat、PredictAnalysis、StudyProgress）
+├── hooks/                  # 前端认证与状态 Hook（useAuth.ts）
+├── services/               # API 客户端与按用户隔离的本地缓存（api.ts、userCache.ts）
+├── constants/              # 高考六大学科知识点配置（subjects.ts）
+├── api/                    # Vercel Serverless Functions（ai/、auth/、health/、lib/、mistakes/、notes/、progress/）
+├── tests/                  # Node 离线测试（database、handlers、user-cache）
+├── docs/                   # PDF 导入与安装使用说明
+├── scripts/                # 本地辅助脚本（setup.sh）
+├── 高考复习-mobile/          # Expo / React Native 移动端独立应用
+│   ├── app/                # Expo Router 页面（(auth)/、(tabs)/、_layout.tsx、index.tsx）
+│   ├── services/           # 移动端 API 请求与本地存储封装
+│   ├── constants/          # 移动端接口地址配置
+│   ├── assets/             # 应用图标与启动图资源
+│   ├── app.json            # Expo 应用配置
+│   ├── eas.json            # EAS 打包配置
+│   └── package.json        # 移动端依赖与脚本
+├── vercel.json             # Vercel 构建与 Serverless 路由配置
+├── vite.config.ts          # Vite 构建配置
+├── package.json            # Web 端依赖与脚本（锁定于 package-lock.json）
+├── SECURITY.md             # 安全漏洞报告说明
+└── LICENSE                 # MIT 开源许可证
+```
+
 ## 🚀 快速开始
 
 ### 本机预览（不接外部服务）
